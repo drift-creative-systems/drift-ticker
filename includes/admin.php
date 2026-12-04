@@ -154,7 +154,7 @@ function drift_ticker_admin_footer_text( $text ) {
 	if ( ! $screen || 'settings_page_' . DRIFT_TICKER_PAGE_SLUG !== $screen->id ) {
 		return $text;
 	}
-	return 'Copyright &copy; ' . esc_html( wp_date( 'Y' ) ) . ' Drift Creative Systems Ltd &middot; Registered in England and Wales, company number 17548220. Registered office: 167-169 Great Portland Street, 5th Floor, London W1W 5PF';
+	return 'Copyright &copy; ' . ( '2026' === wp_date( 'Y' ) ? '2026' : '2026&ndash;' . esc_html( wp_date( 'Y' ) ) ) . ' Drift Creative Systems Ltd &middot; Registered in England and Wales, company number 17548220. Registered office: 167-169 Great Portland Street, 5th Floor, London W1W 5PF';
 }
 
 add_action( 'admin_enqueue_scripts', 'drift_ticker_admin_assets' );
