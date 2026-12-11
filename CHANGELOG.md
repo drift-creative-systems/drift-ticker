@@ -4,6 +4,9 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+### Changed
+- Tested up to WordPress 7.2.
+
 ### Added
 - A plugin icon (`assets/icon.svg` and PNGs), shown on Dashboard → Updates when a new version is out. It appears from the update after this one, as WordPress reads it from the installed version.
 
